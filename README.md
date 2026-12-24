@@ -3,7 +3,9 @@
 An agent skill that writes, scores and rewrites the first 3 seconds of a Reel, TikTok or YouTube Short.
 
 - 3 variants per request: voice, on-screen text, first frame
-- 20 formulas, a hook checklist, and a first frame and length checklist
+- 120 formulas: 20 visual ones, plus 100 sorted by 10 psychology triggers
+- 20 retention phrases, sorted by where they go in the video
+- A hook checklist, and a first frame and length checklist
 - Learns from the creator's own skip rates, best and worst videos alike
 - No invented numbers, no fake testimonials, no promise of virality
 
@@ -19,9 +21,10 @@ Copy this folder into `.claude/skills/hooks-reels/`, or load `SKILL.md` in any a
 
 ## Changelog
 
+- **1.2**: 100 formulas by psychology trigger (from rediumvex/viral-hooks-skill, MIT) and 20 retention phrases by position
 - **1.1**: first frame and length checklist (a face or a comparison at frame 0, a complete phrase on screen, about 15 seconds, product last), checked on the video file itself
 - **1.0**: first version
 
 ## Licence
 
-MIT
+MIT. The 100 formulas come from [rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill), also MIT: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

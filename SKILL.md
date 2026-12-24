@@ -1,7 +1,7 @@
 ---
 name: hooks-reels
 description: Writes, scores and rewrites the hook (first 3 seconds) of a Reel, TikTok or YouTube Short, using the creator's own skip-rate data when available. Use it when the user asks for a hook, an opening line or a first frame, pastes a video script to open, or says a short video loses viewers at the start.
-version: "1.1"
+version: "1.2"
 license: MIT
 ---
 
@@ -14,7 +14,7 @@ Goal: more people stay past the first 3 seconds, and the video keeps the promise
 1. **Frame it.** From the request, work out the topic, the audience, the language and what the video really shows. Ask one question only if the topic is missing. Write in the audience's language, with local idioms.
 2. **Find the concrete detail.** Look in the script for an object, a gesture, a visible mistake or a sourced number. If there is none, suggest one and say it is a suggestion.
 3. **Use the creator's data if there is any.** See "Learn from the account's numbers". Skip this step when there is none.
-4. **Write 3 variants**, each from a different formula in `references/formulas.md`.
+4. **Write 3 variants**, each from a different formula. Start with `references/formulas.md` (20 formulas that show something on screen). If none fits, open `references/formulas-100.md` (100 formulas in 10 psychology triggers) and respect its "Only if" lines. When the user gives a script, also suggest one re-hook from `references/phrases-20.md` for around second 5.
 5. **Run both checklists** (hook, then first frame and length) and rewrite whatever fails.
 6. **Recommend one**, with the reason in one sentence, and say how to test it.
 
@@ -25,7 +25,8 @@ For each variant:
 - **Voice**: 12 words at most, spoken in under 3 seconds
 - **On-screen text**: 3 to 7 words that add to the voice instead of repeating it
 - **First frame**: what is visible at second 0, already in action, with no logo or intro
-- **Formula**: its name
+- **Formula**: its name, or its ID for the list of 100
+- **Re-hook** (when there is a script): the phrase and the second where it goes
 
 To fix an existing hook, first say in one sentence what makes people leave, then give the 3 variants.
 
@@ -71,6 +72,6 @@ Same video, same length, only the hook changes: voice, text and first frame. Pub
 ## Never
 
 - Invented results, testimonials, follower counts or statistics.
-- "90% of people...", "nobody talks about this" or "secret" without proof.
+- "90% of people...", "nobody talks about this" or "secret" without proof, even when a formula or phrase in the lists suggests it.
 - Telling viewers that something happened to them when nothing shows it. Write "may", or show an example.
 - A real person, account or brand presented as fraudulent. Use a fictional example and label it.
