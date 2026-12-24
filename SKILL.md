@@ -1,7 +1,7 @@
 ---
 name: hooks-reels
 description: Writes, scores and rewrites the hook (first 3 seconds) of a Reel, TikTok or YouTube Short, using the creator's own skip-rate data when available. Use it when the user asks for a hook, an opening line or a first frame, pastes a video script to open, or says a short video loses viewers at the start.
-version: "1.0"
+version: "1.1"
 license: MIT
 ---
 
@@ -15,7 +15,7 @@ Goal: more people stay past the first 3 seconds, and the video keeps the promise
 2. **Find the concrete detail.** Look in the script for an object, a gesture, a visible mistake or a sourced number. If there is none, suggest one and say it is a suggestion.
 3. **Use the creator's data if there is any.** See "Learn from the account's numbers". Skip this step when there is none.
 4. **Write 3 variants**, each from a different formula in `references/formulas.md`.
-5. **Run the checklist** and rewrite whatever fails.
+5. **Run both checklists** (hook, then first frame and length) and rewrite whatever fails.
 6. **Recommend one**, with the reason in one sentence, and say how to test it.
 
 ## Output
@@ -29,7 +29,7 @@ For each variant:
 
 To fix an existing hook, first say in one sentence what makes people leave, then give the 3 variants.
 
-## Checklist: every answer must be yes
+## Hook checklist: every answer must be yes
 
 1. Does it make sense with the sound off, to someone who has never heard of the brand?
 2. Is there one precise thing to look at, rather than a vague threat or promise?
@@ -37,6 +37,22 @@ To fix an existing hook, first say in one sentence what makes people leave, then
 4. Is the product name left out of the first sentence, unless this audience already looks for it?
 5. Is every number, quote and result true, with a source?
 6. Does the first frame show the subject of the sentence?
+
+## First frame and length checklist
+
+If the user has their own video rules, read them first: they win over this list.
+
+1. **Something to look at**: frame 0 shows a face or two things to compare. Never an empty background, a logo or a title alone.
+2. **Words already there**: one complete phrase of 3 to 7 words is on screen at frame 0. It does not wait for an animation or for word-by-word captions, which often show only "You get this" at that point.
+3. **Muted test**: frame 0 alone shows what is odd or interesting.
+4. **Length**: about 15 seconds, or less if the story is over sooner. That is roughly 30 to 35 spoken words in all.
+5. **Product last**: the brand appears only in the final seconds.
+
+A strong format to try first: "Which one is real?", with a person, their double and a twist. Use fictional or AI-generated people, and label them.
+
+When the video file exists, check the file and not the script: extract the real first frame and read the real duration, for example with `ffmpeg -i video.mp4 -frames:v 1 frame0.png` and `ffprobe video.mp4`. If you can't open the file, say that this check is still to do.
+
+These are starting points to test on the account, not proven laws.
 
 ## Learn from the account's numbers
 
